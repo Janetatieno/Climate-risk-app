@@ -12,7 +12,7 @@ st.set_page_config(page_title="Climate Sensitivity Predictor")
 @st.cache_resource
 def load_everything():
     model = CatBoostClassifier()
-    model.load_model("climate_model.cbm")
+    model.load_model("climate_model_v2.cbm")
     with open("prep_info.json") as f:
         prep = json.load(f)
     return model, prep
